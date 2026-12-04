@@ -251,7 +251,7 @@ public class Dashboard extends JFrame {
         buttonGroup.setOpaque(false);
 
         ThemeUI.RoundedButton btnTambah = new ThemeUI.RoundedButton("+ Tambah Member", new Color(36, 36, 36), ThemeUI.TEXT_WHITE, ThemeUI.BORDER_CARD);
-        ThemeUI.RoundedButton btnCheckIn = new ThemeUI.RoundedButton("Check-in Hari Ini", ThemeUI.ACCENT_YELLOW, new Color(20, 20, 20), ThemeUI.ACCENT_YELLOW);
+        ThemeUI.RoundedButton btnCheckIn = new ThemeUI.RoundedButton("Check-in Hari Ini", ThemeUI.ACCENT_GREEN, new Color(20, 20, 20), ThemeUI.ACCENT_GREEN);
 
         btnTambah.addActionListener(e -> new AddMemberDialog(this).setVisible(true));
         btnCheckIn.addActionListener(e -> new CheckInDialog(this).setVisible(true));
@@ -458,7 +458,7 @@ public class Dashboard extends JFrame {
         JPanel bottomBar = new JPanel(new FlowLayout(FlowLayout.RIGHT, 10, 10));
         bottomBar.setOpaque(false);
 
-        ThemeUI.RoundedButton btnCheckInSelected = new ThemeUI.RoundedButton("Check-In Member Terpilih", ThemeUI.ACCENT_YELLOW, new Color(20, 20, 20), ThemeUI.ACCENT_YELLOW);
+        ThemeUI.RoundedButton btnCheckInSelected = new ThemeUI.RoundedButton("Check-In Member Terpilih", ThemeUI.ACCENT_GREEN, new Color(20, 20, 20), ThemeUI.ACCENT_GREEN);
         ThemeUI.RoundedButton btnEdit = new ThemeUI.RoundedButton("Edit Member", new Color(45, 45, 45), ThemeUI.TEXT_WHITE, ThemeUI.BORDER_CARD);
         ThemeUI.RoundedButton btnHapus = new ThemeUI.RoundedButton("Hapus Member Terpilih", new Color(55, 28, 28), ThemeUI.TEXT_WHITE, new Color(110, 45, 45));
 
@@ -659,7 +659,7 @@ public class Dashboard extends JFrame {
         txtSearch.setPreferredSize(new Dimension(220, 36));
         txtSearch.setToolTipText("Cari ID transaksi, member, atau paket...");
 
-        ThemeUI.RoundedButton btnAdd = new ThemeUI.RoundedButton("+ Buat Transaksi Baru", ThemeUI.ACCENT_YELLOW, new Color(20, 20, 20), ThemeUI.ACCENT_YELLOW);
+        ThemeUI.RoundedButton btnAdd = new ThemeUI.RoundedButton("+ Buat Transaksi Baru", ThemeUI.ACCENT_GREEN, new Color(20, 20, 20), ThemeUI.ACCENT_GREEN);
         btnAdd.addActionListener(e -> {
             FormDialog.tampilkan(this, new CreatePackageForm());
             refreshAllData();
@@ -711,7 +711,7 @@ public class Dashboard extends JFrame {
         txtSearch.setToolTipText("Cari nama, ID member, atau waktu check-in...");
 
         ThemeUI.RoundedButton btnExport = new ThemeUI.RoundedButton("Export Laporan", new Color(36, 36, 36), ThemeUI.TEXT_WHITE, ThemeUI.BORDER_CARD);
-        ThemeUI.RoundedButton btnCheckIn = new ThemeUI.RoundedButton("Check-in Hari Ini", ThemeUI.ACCENT_YELLOW, new Color(20, 20, 20), ThemeUI.ACCENT_YELLOW);
+        ThemeUI.RoundedButton btnCheckIn = new ThemeUI.RoundedButton("Check-in Hari Ini", ThemeUI.ACCENT_GREEN, new Color(20, 20, 20), ThemeUI.ACCENT_GREEN);
 
         btnExport.addActionListener(e -> exportLaporanPresensi());
         btnCheckIn.addActionListener(e -> new CheckInDialog(this).setVisible(true));
