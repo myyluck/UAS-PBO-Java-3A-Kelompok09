@@ -80,7 +80,6 @@ Program Studi Sistem Informasi, Fakultas Ilmu Komputer, Universitas Singaperbang
    ```bash
    java -jar FitManage.jar
    ```
-   *(Sesuaikan nama berkas `.jar` jika berbeda).*
 
 ### 2b. Menjalankan Melalui Source Code
 1. Buka folder proyek `UAS-PBO-Java-3A-Kelompok09` menggunakan **Visual Studio Code** atau **NetBeans**.
