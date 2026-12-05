@@ -10,7 +10,7 @@ Program Studi Sistem Informasi, Fakultas Ilmu Komputer, Universitas Singaperbang
 | Keterangan | Detail |
 | :--- | :--- |
 | **Kelompok / Kelas** | Kelompok 09 — Kelas 3A |
-| **Dosen Pengampu** | Taufik Ridwan |
+| **Dosen Pengampu** | Taufik Ridwan, M.T. |
 | **Repositori** | `UAS-PBO-Java-3A-Kelompok09` |
 | **Anggota 1** | Mukhlash Hisyam (`2510631250040`) — [@myyluck](https://github.com/myyluck) |
 | **Anggota 2** | Aqila Maulana Ikhsan (`2510631250025`) — [@amikhsan](https://github.com/amikhsan) |
