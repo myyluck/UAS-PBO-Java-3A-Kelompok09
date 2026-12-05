@@ -59,3 +59,6 @@ UAS-PBO-Java-3A-Kelompok09/
 ├── docs/                 # Dokumen Laporan Akhir (.pdf) dan gambar Class Diagram resolusi tinggi
 ├── release/              # Berkas aplikasi siap jalan (FitManage.jar) beserta folder library pendukung (lib/)
 └── README.md             # Dokumentasi utama repositori
+
+---
+**Kolaborator GitHub:** @myyluck & @amikhsan
