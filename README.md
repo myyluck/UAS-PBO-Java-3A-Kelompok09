@@ -1,64 +1,104 @@
-# 🏋️ FitManage — Sistem Manajemen Keanggotaan & Operasional Gym
+# FitManage — Sistem Manajemen Keanggotaan & Operasional Gym
 
-**UAS Pemrograman Berorientasi Objek (SYS61516) — Semester Gasal 2026/2027**  
-Program Studi S1 Sistem Informasi, Fakultas Ilmu Komputer — Universitas Singaperbangsa Karawang
-
----
-
-## 👥 Identitas Kelompok
-
-* **Kelas:** 3A
-* **Kelompok:** 09
-
-| No | Nama Lengkap | NIM |
-| :--- | :--- | :--- |
-| 1 | Mukhlash Hisyam | 2510631250040 |
-| 2 | Aqila Maulana Ikhsan | 2510631250025 |
+Proyek Ujian Akhir Semester mata kuliah **Pemrograman Berorientasi Objek** — Semester Gasal 2026/2027  
+Program Studi Sistem Informasi, Fakultas Ilmu Komputer, Universitas Singaperbangsa Karawang.
 
 ---
 
-## 📌 Tema Proyek yang Dipilih
+## Identitas Kelompok
 
-**Tema 2: Sistem Keanggotaan & Booking Gym / Fitness Center**
-
----
-
-## 📖 Deskripsi Singkat Aplikasi
-
-**FitManage** adalah aplikasi desktop berbasis **Java Swing** dengan tampilan antarmuka *Dark Mode* modern (FlatLaf) yang terintegrasi dengan basis data relasional **PostgreSQL (Supabase)** menggunakan **JDBC**. Aplikasi ini dirancang untuk mendigitalisasi pengelolaan operasional pusat kebugaran (*gym*), meliputi:
-
-* **Dashboard Analitik Real-Time:** Kartu ringkasan KPI (Total Member, Member VIP/PT, Check-In Hari Ini, dan Pendapatan), grafik tren kunjungan/pendaftaran, serta tabel aktivitas *check-in* terbaru.
-* **Manajemen Member (CRUD):** Pendaftaran member baru dengan pembuatan ID otomatis (`MEM-xxx`), validasi nomor HP unik, pembaruan data profil, serta penghapusan berbasis *Soft Delete* untuk menjaga integritas riwayat transaksi.
-* **Presensi Check-In Harian:** Pencatatan kehadiran harian dengan validasi satu kali *check-in* per hari dan pengurangan sisa sesi otomatis khusus paket *Personal Trainer*.
-* **Transaksi & Perpanjangan Paket:** Perhitungan biaya otomatis berdasarkan jenis paket dan durasi langganan yang langsung memperbarui masa aktif member di database.
-* **Manajemen Personal Trainer & Jadwal Kelas:** Pengelolaan data pelatih serta penjadwalan kelas latihan dengan deteksi jadwal bentrok.
-
-### Penerapan 4 Pilar PBO
-1. **Encapsulation:** Pembatasan akses atribut menggunakan modifier `private` dan `protected` pada kelas model (seperti `Member`) yang diakses melalui method *Getter* dan *Setter*.
-2. **Inheritance:** Pewarisan atribut dan perilaku dari kelas induk `Member` ke kelas turunan `MemberRegular`, `MemberVIP`, dan `PersonalTrainer` menggunakan kata kunci `extends` serta `super()`.
-3. **Polymorphism:** Penerapan *Method Overriding* (`@Override`) pada method `getJenisMember()`, `getHargaPerBulan()`, `getBenefit()`, dan `getInfoTambahan()`, serta pengelolaan koleksi objek turunan dalam satu `List<Member>` dan pengecekan tipe melalui `instanceof`.
-4. **Abstraction:** Penggunaan `abstract class Member` sebagai kerangka dasar objek member serta `interface` pada lapisan DAO (`MemberDAO`, dll.) untuk memisahkan kontrak operasi data dari implementasi query SQL.
+| Keterangan | Detail |
+| :--- | :--- |
+| **Kelompok / Kelas** | Kelompok 09 — Kelas 3A |
+| **Dosen Pengampu** | Taufik Ridwan |
+| **Repositori** | `UAS-PBO-Java-3A-Kelompok09` |
+| **Anggota 1** | Mukhlash Hisyam (`2510631250040`) — [@myyluck](https://github.com/myyluck) |
+| **Anggota 2** | Ikhsan (`2510631250025`) — [@amikhsan](https://github.com/amikhsan) |
 
 ---
 
-## ⚙️ Kebutuhan Sistem (System Requirements)
+## Tema Proyek
 
-* **Bahasa Pemrograman:** Java (JDK 26 — `2026-03-17`)
-* **GUI Framework & Library:** Java Swing, FlatLaf (`flatlaf.jar`)
-* **DBMS & Konektor:** PostgreSQL (Cloud-hosted via Supabase) & PostgreSQL JDBC Driver (`postgresql.jar`)
-* **Sistem Operasi:** Windows / Linux / macOS yang mendukung Java Runtime Environment (JRE/JDK 26)
+**Sistem Manajemen Keanggotaan & Operasional Pusat Kebugaran (Gym)** — digitalisasi pencatatan data member, paket keanggotaan, jadwal latihan bersama *personal trainer*, presensi harian (*check-in*), dan rekapitulasi pembayaran.
 
 ---
 
-## 📂 Struktur Direktori Repositori
+## Deskripsi Singkat & Fitur Utama
+
+**FitManage** adalah aplikasi desktop berbasis **Java Swing** dengan antarmuka modern (*dark mode*) yang terhubung ke basis data **PostgreSQL (Supabase)** melalui **JDBC**. Aplikasi ini dirancang untuk menggantikan pencatatan manual di pusat kebugaran agar status masa aktif member, jadwal sesi latihan, hingga arus kas pembayaran terpantau secara *real-time* dalam satu dasbor terpusat.
+
+| Modul | Deskripsi Fungsional |
+| :--- | :--- |
+| **Dashboard Analitik** | Menampilkan ringkasan metrik operasional (*Total Member*, *Check-In Hari Ini*, pendapatan), daftar aktivitas *check-in* terbaru, serta visualisasi grafik garis (`LineChartPanel`) dan diagram lingkaran (`PieChartPanel`). |
+| **Manajemen Member** | Pengelolaan data anggota gym (tambah, ubah, hapus, pencarian data) beserta pemilihan paket keanggotaan dan pemantauan status aktif. |
+| **Presensi (*Check-In*)** | Pencatatan kehadiran harian member ke area gym yang tervalidasi dengan status keanggotaan aktif. |
+| **Penjadwalan Trainer** | Pengaturan data *personal trainer* dan penjadwalan sesi latihan antara member dengan pelatih. |
+| **Transaksi Pembayaran** | Pencatatan pembayaran paket keanggotaan maupun sesi latihan yang otomatis terintegrasi ke laporan keuangan dasbor. |
+
+---
+
+## Penerapan Konsep & Arsitektur PBO
+
+### 1. Empat Pilar Pemrograman Berorientasi Objek
+
+| Pilar PBO | Implementasi dalam FitManage |
+| :--- | :--- |
+| **Encapsulation** | Seluruh kelas entitas/model (`Member`, `Trainer`, `Jadwal`, `Presensi`, `Transaksi`) menerapkan atribut `private` dengan akses terkontrol melalui *getter* dan *setter*. |
+| **Inheritance** | Pewarisan komponen antarmuka Swing (`JFrame` dan `JPanel`) pada `Dashboard`, panel grafik kustom (`LineChartPanel`, `PieChartPanel`), serta struktur tabel pada `ThemeUI`. |
+| **Polymorphism** | *Method overriding* pada penggambaran komponen grafik (`paintComponent(Graphics g)`), implementasi metode kontrak DAO di setiap kelas `*DAOImpl`, serta pembaruan tampilan dinamis melalui *callback* listener. |
+| **Abstraction** | Pemisahan kontrak akses basis data dari implementasi SQL menggunakan *interface* (`MemberDAO`, `PresensiDAO`, `JadwalDAO`, `TrainerDAO`, `TransaksiDAO`) serta kontrak *listener* pada `DataStore.Listener`. |
+
+### 2. Pola Desain (*Design Pattern*)
+
+* **Singleton Pattern (`DataStore`)**: Menjamin hanya ada satu instans penyimpanan memori terpusat selama aplikasi berjalan melalui pemanggilan `DataStore.getInstance()`.
+* **Observer Pattern (`DataStore.Listener`)**: Menghubungkan `DataStore` dengan komponen `Dashboard` sehingga tabel aktivitas dan grafik statistik otomatis diperbarui setiap kali terjadi penambahan atau perubahan data.
+* **Data Access Object / DAO Pattern (`fitmanage.dao`)**: Memisahkan seluruh kueri SQL JDBC dari lapisan antarmuka ke dalam pasangan *interface* (`*DAO`) dan kelas implementasi (`*DAOImpl`).
+
+---
+
+## Kebutuhan Sistem
+
+| Komponen | Spesifikasi / Versi |
+| :--- | :--- |
+| **Java Development Kit (JDK)** | JDK 17 atau versi lebih baru |
+| **Database Management System** | PostgreSQL 15+ (mendukung PostgreSQL lokal maupun Supabase Cloud) |
+| **Driver Koneksi** | PostgreSQL JDBC Driver (`postgresql-*.jar`) |
+| **IDE (Opsional)** | Visual Studio Code (Extension Pack for Java) / Apache NetBeans |
+
+---
+
+## Langkah Menjalankan Program
+
+### 1. Persiapan Basis Data
+1. Buat database baru di PostgreSQL lokal (via pgAdmin/psql) atau buka **SQL Editor** pada proyek **Supabase**.
+2. Impor dan jalankan skrip struktur tabel beserta data awal yang tersedia di dalam folder `database/`.
+3. Pastikan konfigurasi *host*, *port*, nama database, *username*, dan *password* pada kelas koneksi JDBC sudah sesuai dengan kredensial PostgreSQL/Supabase Anda.
+
+### 2a. Menjalankan Melalui File Executable (`.jar`)
+1. Buka folder `release/` pada repositori ini dan pastikan berkas `.jar` beserta pustaka pendukungnya (`lib/`) berada dalam satu direktori yang sesuai.
+2. Buka terminal/CMD pada folder `release/`, lalu jalankan perintah:
+   ```bash
+   java -jar FitManage.jar
+   ```
+   *(Sesuaikan nama berkas `.jar` jika berbeda).*
+
+### 2b. Menjalankan Melalui Source Code
+1. Buka folder proyek `UAS-PBO-Java-3A-Kelompok09` menggunakan **Visual Studio Code** atau **NetBeans**.
+2. Pastikan pustaka `postgresql-*.jar` sudah terdaftar di *Referenced Libraries / Classpath*.
+3. Jalankan kelas utama (*Main Class*) pada paket `fitmanage` untuk membuka jendela `Dashboard`.
+
+---
+
+## Struktur Repositori
 
 ```text
 UAS-PBO-Java-3A-Kelompok09/
-├── src/                  # Kode sumber proyek Java lengkap beserta struktur package (fitmanage & fitmanage.dao)
-├── database/             # Skrip SQL (.sql) struktur tabel relasional beserta data awal (dummy data)
-├── docs/                 # Dokumen Laporan Akhir (.pdf) dan gambar Class Diagram resolusi tinggi
-├── release/              # Berkas aplikasi siap jalan (FitManage.jar) beserta folder library pendukung (lib/)
-└── README.md             # Dokumentasi utama repositori
-
----
-Kolaborator GitHub: @myyluck & @amikhsan
+├── README.md                     ← Dokumentasi utama repositori
+├── database/                     ← Skrip SQL struktur tabel & data awal (dummy data)
+├── docs/
+│   ├── Class_Diagram_FitManage.png
+│   └── Laporan Akhir_PemrogramanBerbasisObjek_Fitmanage.pdf
+├── release/                      ← Berkas aplikasi siap jalan (.jar) & library pendukung
+└── src/
+    └── fitmanage/                ← Kode sumber utama (UI, Model, DataStore, & paket dao)
+```
