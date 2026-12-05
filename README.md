@@ -61,5 +61,4 @@ UAS-PBO-Java-3A-Kelompok09/
 └── README.md             # Dokumentasi utama repositori
 
 ---
-**Kolaborator GitHub:** @myyluck & @amikhsan
-
+Kolaborator GitHub: @myyluck & @amikhsan
