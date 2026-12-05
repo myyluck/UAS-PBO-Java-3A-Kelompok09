@@ -13,7 +13,7 @@ Program Studi Sistem Informasi, Fakultas Ilmu Komputer, Universitas Singaperbang
 | **Dosen Pengampu** | Taufik Ridwan |
 | **Repositori** | `UAS-PBO-Java-3A-Kelompok09` |
 | **Anggota 1** | Mukhlash Hisyam (`2510631250040`) — [@myyluck](https://github.com/myyluck) |
-| **Anggota 2** | Ikhsan (`2510631250025`) — [@amikhsan](https://github.com/amikhsan) |
+| **Anggota 2** | Aqila Maulana Ikhsan (`2510631250025`) — [@amikhsan](https://github.com/amikhsan) |
 
 ---
 
