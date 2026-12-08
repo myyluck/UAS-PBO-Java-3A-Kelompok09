@@ -72,7 +72,7 @@ Program Studi Sistem Informasi, Fakultas Ilmu Komputer, Universitas Singaperbang
 ### 1. Persiapan Basis Data
 1. Buat database baru di PostgreSQL lokal (via pgAdmin/psql) atau buka **SQL Editor** pada proyek **Supabase**.
 2. Impor dan jalankan skrip struktur tabel beserta data awal yang tersedia di dalam folder `database/`.
-3. Pastikan konfigurasi *host*, *port*, nama database, *username*, dan *password* pada kelas koneksi JDBC sudah sesuai dengan kredensial PostgreSQL/Supabase Anda.
+3. Pastikan konfigurasi *host*, *port*, nama database, *username*, dan *password* pada kelas koneksi JDBC sudah sesuai dengan kredensial PostgreSQL/Supabase.
 
 ### 2a. Menjalankan Melalui File Executable (`.jar`)
 1. Buka folder `release/` pada repositori ini dan pastikan berkas `.jar` beserta pustaka pendukungnya (`lib/`) berada dalam satu direktori yang sesuai.
